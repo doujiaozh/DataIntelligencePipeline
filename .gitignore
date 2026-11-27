@@ -1,0 +1,10 @@
+build/
+data/minidb/
+data/ai_result.bin
+data/rv_output.txt
+components/tinygpt-c/assets/model.bin
+components/tinygpt-c/assets/model.safetensors
+components/**/build/
+*.o
+*.exe
+__pycache__/
